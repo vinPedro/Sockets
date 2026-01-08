@@ -1,0 +1,17 @@
+<configuration>
+
+    <root level="ERROR">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Hibernate completamente silenciado -->
+    <logger name="org.hibernate" level="OFF"/>
+    <logger name="org.jboss" level="OFF"/>
+
+</configuration>
